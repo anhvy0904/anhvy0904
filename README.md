@@ -41,8 +41,8 @@ Away from the keyboard, I like reading and hiking.
 
 ## My GitHub activity
 
-**221 contributions** from September through November 2026. Each square represents a day, with darker blues for busier days.
+This month and the previous two months, [updated automatically](https://github.com/anhvy0904/anhvy0904/actions/workflows/activity.yml). Each square is a day. Darker blues mean more contributions.
 
-<img src="./assets/activity.svg" width="100%" alt="GitHub contributions in 2026 — September 128, October 47, November 46" />
+<img src="./assets/activity.svg" width="100%" alt="Daily GitHub contributions and monthly totals for the last three months" />
 
 <img src="./assets/tide.svg" width="100%" alt="Thanks for stopping by!" />
