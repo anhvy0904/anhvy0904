@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="40" viewBox="0 0 156 40" role="img">
+<title>Get in touch</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#005A9C}</style>
+<rect width="156" height="40" fill="#A0E0EF" rx="20"/>
+<text x="19" y="25.5" font-size="16" font-weight="600" style="fill:#005A9C">Get in touch</text>
+<path d="M0 3H20V17H0ZM0 4l10 8L20 4" transform="translate(121 10)" fill="none" stroke="#005A9C" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+</svg>

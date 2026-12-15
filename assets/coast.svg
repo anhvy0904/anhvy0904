@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 310" width="1080" height="310" role="img" aria-labelledby="title">
+<title id="title">Hi, I'm Anh Vy. Computer Science at VKU, Da Nang, Vietnam.</title>
+<defs>
+  <linearGradient id="sky" x1="0" y1="1" x2="0.85" y2="0">
+    <stop stop-color="#fff"/><stop offset=".52" stop-color="#A0E0EF"/><stop offset="1" stop-color="#60C1E5"/>
+  </linearGradient>
+  <linearGradient id="sea" x2="0" y2="1">
+    <stop stop-color="#60C1E5"/><stop offset="1" stop-color="#005A9C"/>
+  </linearGradient>
+  <clipPath id="card"><rect width="1080" height="310" rx="26"/></clipPath>
+  <path id="gull" d="M-17 0Q-6 -2 0 7Q3 -4 17 -7" stroke="#005A9C" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+  <path id="spark" d="M-11 0Q0 -1 0 -13Q1 0 11 0Q0 1 0 13Q-1 0 -11 0" fill="white"/>
+</defs>
+<style>
+  text{font-family:'Segoe UI',Arial,sans-serif;fill:#005A9C}
+  @media(prefers-reduced-motion:no-preference){
+    .birds{animation:drift 8s ease-in-out infinite}
+    .glint{animation:shine 3.5s ease-in-out infinite}
+    .boat{animation:float 4s ease-in-out infinite}
+    .type{animation:type 7s steps(22,end) infinite}
+    .cursor{animation:blink 1s step-end infinite}
+  }
+  @keyframes drift{50%{transform:translate(13px,-9px)}}
+  @keyframes shine{50%{opacity:.28}}
+  @keyframes float{50%{transform:translate(5px,-4px)}}
+  @keyframes type{0%,7%{transform:translateX(-350px)}48%,92%{transform:translateX(0)}100%{transform:translateX(-350px)}}
+  @keyframes blink{50%{opacity:0}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1080" height="310" fill="url(#sky)"/>
+  <circle cx="850" cy="138" r="118" fill="white" opacity=".14"/>
+  <circle cx="850" cy="138" r="99" fill="white" opacity=".3"/>
+  <circle cx="850" cy="138" r="83" fill="white"/>
+  <path fill="white" opacity=".5" d="M532 65q9-20 36-16q31-51 76-11q33-10 49 17q25-2 43 10ZM946 98q10-16 36-16q19-33 53-22q26-41 78-16v54Z"/>
+  <path fill="#A0E0EF" d="M373 219l114-31 68 5 70-25 53 7 47-27 22-3 52 22 43-5 88-23 47 8 70-38 33-1v134H373Z"/>
+  <path fill="#60C1E5" d="M404 228l103-24 74-6 50-15 56 4 76-26 76 28 66-11 87-37 26-3 62-19v121Z"/>
+  <g fill="#005A9C" opacity=".46">
+    <path d="M467 226v-17h15v-9h12v22h9v-29h10v-12h8v12h6v28h8v-18h18v-22h19v40h9v-21h28v20h16v-32h11v-8h8v40h14v-18h16v20h16v-33h11v35Z"/>
+    <path d="M562 211q60-89 123 0q61-62 105 0" stroke="#005A9C" stroke-width="4" fill="none"/>
+    <path d="M550 210h265v5H550zm40-27h3v37h-3zm31-15h3v52h-3zm31 13h3v39h-3zm56 11h3v28h-3zm28-12h3v40h-3zm28 12h3v28h-3z"/>
+  </g>
+  <path fill="url(#sea)" d="M0 229Q325 214 1080 215V310H0Z"/>
+  <path fill="white" opacity=".8" d="M718 218h158l-39 4h-83l50 4-14 2h-71l31-4zM785 233h72l-36 3h-57zm-87 9h106l-33 3h-61z"/>
+  <g class="birds"><use href="#gull" transform="translate(741 96) rotate(-7)"/><use href="#gull" transform="translate(695 119) scale(.68)"/><use href="#gull" transform="translate(800 75) scale(.58)"/></g>
+  <g transform="translate(928 40)">
+    <path fill="white" d="M-12 59h24l15 119h-54Z"/>
+    <path fill="#A0E0EF" d="M4 59h8l15 119H10Z"/>
+    <path fill="#005A9C" d="M-15 83l29-9 3 21-35 11Zm-6 48 41-14 3 22-47 15Zm13 48v-13a8 8 0 0 1 16 0v13Z"/>
+    <path fill="#005A9C" d="M-23 53h46l-8 10h-30ZM-17 32 0 15 17 32Z"/>
+    <path stroke="#005A9C" stroke-width="3" fill="none" d="M0 0v21M-12 53V32h24v21m-32 0V42h40v11"/>
+    <path fill="#005A9C" d="M0 1q8-4 20 1v10q-9-5-20-1"/>
+    <circle cy="41" r="6" fill="white"/>
+  </g>
+  <path fill="#005A9C" d="M796 235l27-15 36-4 21-20 23 2 35-9 29 9 33-22 21 2 36-24 23-2v110Z"/>
+  <path fill="#60C1E5" d="M823 220l36-4 21-20-6 13 23 3zm144-22 33-22 21 2-23 4z"/>
+  <g class="boat">
+    <path fill="white" d="M621 234l36-57v57Zm41-46 20 46h-20Z"/>
+    <path fill="#005A9C" d="M613 238h75l-12 10h-50Z"/>
+  </g>
+  <path fill="#A0E0EF" d="M0 208C225 284 352 183 585 249S923 204 1080 234V310H0Z"/>
+  <path fill="#60C1E5" d="M0 237C170 292 320 207 532 258S877 215 1080 252V310H0Z"/>
+  <path fill="#005A9C" d="M0 263C192 310 295 222 504 271S832 231 1080 275V310H0Z"/>
+  <path fill="none" stroke="white" stroke-width="2" opacity=".55" d="M-15 246C170 311 325 218 523 266S858 218 1090 266"/>
+  <g class="glint"><use href="#spark" x="599" y="102"/><use href="#spark" x="1003" y="43"/><use href="#spark" x="183" y="274"/><use href="#spark" x="766" y="281"/></g>
+  <g transform="translate(62 56)">
+    <path d="M0-6a8 8 0 1 1 16 0q0 5-8 14Q0-1 0-6" fill="#005A9C"/><circle cx="8" cy="-6" r="3" fill="white"/>
+    <text x="30" y="4" font-size="18" font-weight="700" letter-spacing="3">DA NANG, VIETNAM</text>
+    <text x="-4" y="84" font-size="72" font-weight="800" letter-spacing="-3">Hi, I’m Anh Vy!</text>
+    <clipPath id="typing"><rect class="type" x="0" y="98" width="350" height="40"/></clipPath>
+    <text clip-path="url(#typing)" y="128" font-size="23" textLength="350" lengthAdjust="spacingAndGlyphs" style="font-family:Consolas,monospace">Computer Science @ VKU</text>
+    <g class="type"><path class="cursor" d="M354 107v26" stroke="#005A9C" stroke-width="3"/></g>
+  </g>
+</g>
+</svg>

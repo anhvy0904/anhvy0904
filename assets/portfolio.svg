@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="40" viewBox="0 0 156 40" role="img">
+<title>My portfolio</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#005A9C}</style>
+<rect width="156" height="40" fill="#005A9C" rx="20"/>
+<text x="19" y="25.5" font-size="16" font-weight="600" style="fill:#fff">My portfolio</text>
+<path d="M2 17 17 2M4 2h13v13" transform="translate(121 10)" fill="none" stroke="#fff" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+</svg>

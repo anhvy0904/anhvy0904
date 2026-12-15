@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="110" viewBox="0 0 1080 110" role="img">
+<title>Thanks for stopping by!</title>
+<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#005A9C}</style>
+<path d="M0 20C280 115 670-57 1080 28V110H0Z" fill="#A0E0EF"/>
+<path d="M0 45C280 100 670-35 1080 43V110H0Z" fill="#60C1E5"/>
+<path d="M0 54C280 130 670-8 1080 57V110H0Z" fill="#005A9C"/>
+<text x="540" y="88" font-size="23" font-weight="600" style="fill:white" text-anchor="middle">Thanks for stopping by!</text>
+</svg>
