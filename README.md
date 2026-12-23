@@ -1,5 +1,5 @@
 <a href="https://profile-myself-six.vercel.app/">
-  <img src="./assets/coast.svg" width="100%" alt="Open Anh Vy’s portfolio — Hi, I'm Anh Vy. I love using tech to brighten your day and make you smile." />
+  <img src="./assets/profile-banner.svg" width="100%" alt="Open Anh Vy’s portfolio — Hi, I'm Anh Vy. I love using tech to brighten your day and make you smile." />
 </a>
 
 <p align="center">
