@@ -8,11 +8,11 @@
 
 ## A little about me
 
-I’m **Nguyen Thi Anh Vy**, a Computer Science student at **Vietnam-Korea University of Information and Communication Technology (VKU)** in Da Nang.
+I’m **Nguyen Thi Anh Vy**, a Computer Science student at **Vietnam-Korea University of Information and Communication Technology (VKU)** in Da Nang, Vietnam.
 
-Sometimes studying Japanese turns into a coding project. I’ve passed **JLPT N4**, and I’m working toward N3. I built a study site where I can revisit mistakes and practice translating between Vietnamese and Japanese, one sentence at a time. [Try a lesson with me ↗](https://websitereviewjlpt.vercel.app/)
+I enjoy exploring new technologies, and I learn best by building things. I’ve passed **JLPT N4** and I’m preparing for N3. I built a [Japanese study site](https://websitereviewjlpt.vercel.app/) to review my mistakes and practice translating between Vietnamese and Japanese.
 
-I’m interested in **applied AI** and accessible design. For [Color Blindness Assistant](https://profile-myself-six.vercel.app/#projects), I researched how different jobs use color so our team could help high school students with color vision deficiency explore career options.
+I’m currently learning **Amazon Web Services (AWS)** on my own. I’d love to contribute to a real-world AWS project and learn how teams deploy an app and keep it running as more people use it.
 
 Away from the keyboard, I like reading and hiking.
 
@@ -25,7 +25,7 @@ Away from the keyboard, I like reading and hiking.
 | [**VKU Bookroom**](https://github.com/anhvy0904/Room-Booking) | Find a free study room or computer lab on campus and reserve it for your group. |
 | [**VKU Field Survey**](https://github.com/anhvy0904/vku-field-survey-pwa) | Document campus facilities with photos and GPS while offline, then sync when you reconnect. |
 
-## Tools I use
+## Tools and technologies
 
 <p align="center">
   <img src="./assets/typescript.svg" height="36" alt="TypeScript" />
@@ -37,6 +37,8 @@ Away from the keyboard, I like reading and hiking.
   <img src="./assets/firebase.svg" height="36" alt="Firebase" />
   <img src="./assets/git.svg" height="36" alt="Git" />
   <img src="./assets/figma.svg" height="36" alt="Figma" />
+  <br />
+  <img src="./assets/aws.svg" height="36" alt="AWS — ongoing self-study" />
 </p>
 
 ## My GitHub activity
