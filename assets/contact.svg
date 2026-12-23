@@ -1,7 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="156" height="40" viewBox="0 0 156 40" role="img">
-<title>Get in touch</title>
-<style>text{font-family:"Segoe UI",Arial,sans-serif;fill:#005A9C}</style>
-<rect width="156" height="40" fill="#A0E0EF" rx="20"/>
-<text x="19" y="25.5" font-size="16" font-weight="600" style="fill:#005A9C">Get in touch</text>
-<path d="M0 3H20V17H0ZM0 4l10 8L20 4" transform="translate(121 10)" fill="none" stroke="#005A9C" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="156" height="44" viewBox="0 0 156 44" role="img">
+  <title>Get in touch</title>
+  <style>
+    svg{color:#102331} .surface{fill:#f2f9fd}
+    @media (prefers-color-scheme:dark){svg{color:#f1f9fd} .surface{fill:#091b2b}}
+  </style>
+  <rect class="surface" x=".8" y=".8" width="154.4" height="42.4" rx="21.2" stroke="currentColor" stroke-width="1.5"/>
+  <text x="22" y="27.3" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="15" textLength="85" lengthAdjust="spacingAndGlyphs" fill="currentColor">Get in touch</text>
+  <g stroke="currentColor" fill="none" stroke-width="1.7" stroke-linejoin="round">
+    <rect x="117" y="15.5" width="17" height="13" rx="2"/>
+    <path d="M117 17l8.5 6 8.5-6"/>
+  </g>
 </svg>
