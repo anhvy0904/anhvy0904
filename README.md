@@ -18,11 +18,11 @@ Away from the keyboard, I like reading and hiking.
 
 ## Selected projects
 
-| # | Project | Category |
-| :--- | :--- | :--- |
-| 01 | [**Zengaku** ↗](https://profile-myself-six.vercel.app/projects/zengaku) | Web Application |
-| 02 | [**Color Blindness Assistant** ↗](https://profile-myself-six.vercel.app/projects/color-blindness-assistant) | AI & Data Project |
-| 03 | [**AI Aging Care** ↗](https://profile-myself-six.vercel.app/projects/ai-aging-care) | Mobile & UI/UX Application |
+| # | Project | Category | What it does |
+| :--- | :--- | :--- | :--- |
+| 01 | [**Zengaku** ↗](https://profile-myself-six.vercel.app/projects/zengaku) | Web Application | Helps students organize study materials and track their progress. |
+| 02 | [**Color Blindness Assistant** ↗](https://profile-myself-six.vercel.app/projects/color-blindness-assistant) | AI & Data Project | Helps students with color blindness compare how different careers use color. |
+| 03 | [**AI Aging Care** ↗](https://profile-myself-six.vercel.app/projects/ai-aging-care) | Mobile & UI/UX Application | Suggests daily activities for older adults based on their facial expressions. |
 
 ## Tools and technologies
 
