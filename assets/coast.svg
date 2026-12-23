@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 310" width="1080" height="310" role="img" aria-labelledby="title">
-<title id="title">Hi, I'm Anh Vy. Computer Science at VKU, Da Nang, Vietnam.</title>
+<title id="title">Hi, I'm Anh Vy. I love using tech to brighten your day and make you smile.</title>
 <defs>
   <linearGradient id="sky" x1="0" y1="1" x2="0.85" y2="0">
     <stop stop-color="#fff"/><stop offset=".52" stop-color="#A0E0EF"/><stop offset="1" stop-color="#60C1E5"/>
@@ -17,13 +17,13 @@
     .birds{animation:drift 8s ease-in-out infinite}
     .glint{animation:shine 3.5s ease-in-out infinite}
     .boat{animation:float 4s ease-in-out infinite}
-    .type{animation:type 7s steps(22,end) infinite}
+    .type{animation:type 1.5s steps(19,end)}
     .cursor{animation:blink 1s step-end infinite}
   }
   @keyframes drift{50%{transform:translate(13px,-9px)}}
   @keyframes shine{50%{opacity:.28}}
   @keyframes float{50%{transform:translate(5px,-4px)}}
-  @keyframes type{0%,7%{transform:translateX(-350px)}48%,92%{transform:translateX(0)}100%{transform:translateX(-350px)}}
+  @keyframes type{from{transform:translateX(-304px)}to{transform:translateX(0)}}
   @keyframes blink{50%{opacity:0}}
 </style>
 <g clip-path="url(#card)">
@@ -62,13 +62,14 @@
   <path fill="#005A9C" d="M0 263C192 310 295 222 504 271S832 231 1080 275V310H0Z"/>
   <path fill="none" stroke="white" stroke-width="2" opacity=".55" d="M-15 246C170 311 325 218 523 266S858 218 1090 266"/>
   <g class="glint"><use href="#spark" x="599" y="102"/><use href="#spark" x="1003" y="43"/><use href="#spark" x="183" y="274"/><use href="#spark" x="766" y="281"/></g>
-  <g transform="translate(62 56)">
+  <g transform="translate(62 39)">
     <path d="M0-6a8 8 0 1 1 16 0q0 5-8 14Q0-1 0-6" fill="#005A9C"/><circle cx="8" cy="-6" r="3" fill="white"/>
     <text x="30" y="4" font-size="18" font-weight="700" letter-spacing="3">DA NANG, VIETNAM</text>
-    <text x="-4" y="84" font-size="72" font-weight="800" letter-spacing="-3">Hi, I’m Anh Vy!</text>
-    <clipPath id="typing"><rect class="type" x="0" y="98" width="350" height="40"/></clipPath>
-    <text clip-path="url(#typing)" y="128" font-size="23" textLength="350" lengthAdjust="spacingAndGlyphs" style="font-family:Consolas,monospace">Computer Science @ VKU</text>
-    <g class="type"><path class="cursor" d="M354 107v26" stroke="#005A9C" stroke-width="3"/></g>
+    <text x="-4" y="70" font-size="72" font-weight="800" letter-spacing="-3">Hi, I'm Anh Vy.</text>
+    <text y="114" font-size="30" font-weight="600" textLength="510" lengthAdjust="spacingAndGlyphs">I love using tech to brighten your day</text>
+    <clipPath id="typing"><rect class="type" x="0" y="122" width="304" height="40"/></clipPath>
+    <text clip-path="url(#typing)" y="151" font-size="31" font-weight="700" textLength="302" lengthAdjust="spacingAndGlyphs">and make you smile.</text>
+    <g class="type"><path class="cursor" d="M308 127v29" stroke="#005A9C" stroke-width="3"/></g>
   </g>
 </g>
 </svg>
