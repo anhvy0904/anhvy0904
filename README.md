@@ -10,7 +10,7 @@
 
 I’m **Nguyen Thi Anh Vy**, a Computer Science student at **Vietnam-Korea University of Information and Communication Technology (VKU)** in Da Nang, Vietnam.
 
-I enjoy exploring new technologies, and I learn best by building things. I’ve passed **JLPT N4** and I’m preparing for N3. I built a [Japanese study site](https://websitereviewjlpt.vercel.app/) to review my mistakes and practice translating between Vietnamese and Japanese.
+I enjoy exploring new technologies, and I learn best by building things. I’ve passed **JLPT N4** and I’m preparing for N3. I built a Japanese study site to review my mistakes and practice translating between Vietnamese and Japanese.
 
 I’m currently learning **Amazon Web Services (AWS)** on my own. I’d love to contribute to a real-world AWS project and learn how teams deploy an app and keep it running as more people use it.
 
