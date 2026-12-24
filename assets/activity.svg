@@ -103,5 +103,6 @@ text{font-family:"Segoe UI",Arial,sans-serif;fill:#005A9C}
 <rect x="180" y="125" width="31" height="25" rx="6" fill="#A0E0EF" class="lit" style="animation-delay:4.05s"><title>2026-12-21 · 1</title></rect>
 <rect x="219" y="125" width="31" height="25" rx="6" fill="#A0E0EF" class="lit" style="animation-delay:4.10s"><title>2026-12-22 · 1</title></rect>
 <rect x="258" y="125" width="31" height="25" rx="6" fill="#005A9C" class="lit" style="animation-delay:4.15s"><title>2026-12-23 · 17</title></rect>
+<rect x="297" y="125" width="31" height="25" rx="6" fill="#d6edf7"><title>2026-12-24 · 0</title></rect>
 </g>
 </svg>
